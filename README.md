@@ -1,3 +1,5 @@
+﻿> This repository is no longer maintained. Use [`K32GetModuleFileNameEx()`](https://github.com/NsPro04/GetModuleFileName) instead. It provides the same functionality in a better, safer, and more convenient way.
+
 ## Description
 C++20 WinAPI example of getting the canonical path to an executable file.
 
